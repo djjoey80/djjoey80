@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Joey... 
 - 👀 I am a Software Developer
-- 🌱 I’m currently learning VueJS
+- 🌱 I’m a web developer and a Forex indicator and bot developer
 
 
 <!---
